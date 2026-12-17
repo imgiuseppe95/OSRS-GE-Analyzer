@@ -1,4 +1,7 @@
 # OSRS Grand Exchange Flipping Analyzer
+## Dashboard Preview
+
+![OSRS Grand Exchange Market Analyzer Dashboard](assets/dashboard-overview.png)
 
 A friendly tool that collects live Old School RuneScape Grand Exchange prices and
 turns them into ready-to-use flipping reports for Excel or Power BI.
